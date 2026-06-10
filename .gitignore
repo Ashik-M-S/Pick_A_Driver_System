@@ -1,0 +1,37 @@
+# Compiled Java files
+*.class
+
+bin/
+*.class
+
+# Eclipse build output
+bin/
+
+# Eclipse project settings
+.settings/
+.metadata/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA (safe to include even if not using it)
+.idea/
+out/
+
+# NetBeans
+nbproject/private/
+
+# Maven
+target/
+
+# Gradle
+build/
+.gradle/
