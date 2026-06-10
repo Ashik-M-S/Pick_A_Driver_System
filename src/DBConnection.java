@@ -3,10 +3,10 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class DBConnection {
-    // MySQL connection credentials
+    // MySQL connection credentials — update these with your local MySQL details
     private static final String URL = "jdbc:mysql://localhost:3306/pickadriverdb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
     private static final String USER = "root";
-    private static final String PASSWORD = "hari2005";
+    private static final String PASSWORD = "your_mysql_password_here"; // <-- change this
 
     public static Connection getConnection() throws SQLException {
         try {

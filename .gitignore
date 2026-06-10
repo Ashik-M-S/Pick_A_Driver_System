@@ -35,3 +35,6 @@ target/
 # Gradle
 build/
 .gradle/
+
+# Local run script (has machine-specific JDK path)
+run.bat
